@@ -1,0 +1,51 @@
+{
+  "name": "@reneturcios/slopcheck",
+  "version": "1.0.0",
+  "description": "Pre-install slopsquat check for npm packages: does it exist, how old is it, who maintains it, is the name a typosquat of a popular package? Zero dependencies.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "slopcheck": "dist/cli.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CloudCorpRecords/slopcheck.git"
+  },
+  "homepage": "https://github.com/CloudCorpRecords/slopcheck#readme",
+  "bugs": {
+    "url": "https://github.com/CloudCorpRecords/slopcheck/issues"
+  },
+  "keywords": [
+    "slopsquatting",
+    "typosquatting",
+    "npm",
+    "security",
+    "supply-chain",
+    "cli",
+    "developer-tools",
+    "claude-code",
+    "cursor",
+    "mcp",
+    "audit",
+    "packages"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "tsx --test test/*.test.ts",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "tsx": "^4",
+    "typescript": "^5"
+  }
+}
